@@ -9,7 +9,7 @@
 export default {
   data() {
     return {
-      name: 'Apples',
+      name: 'Apple',
       message: 'I like apples'
     }
   }
